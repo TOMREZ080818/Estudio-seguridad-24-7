@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vigilancia Segura 24/7: monitoreo inteligente, reportes auditables y optimización de costos para edificios y condominios.">
+<title>Vigilancia Segura 24/7</title>
+<link rel="stylesheet" href="tommy.css">
+</head>
+<body>
+<header class="topbar">
+ <div class="container nav">
+  <a class="brand" href="#inicio"><span class="brandmark">⌁</span><span>VIGILANCIA SEGURA<small> 24/7</small></span></a>
+  <nav class="navlinks" id="navlinks">
+   <a href="#beneficios">Beneficios</a><a href="#calculadora">Calculadora ROI</a><a href="#funciona">Cómo funciona</a><a href="#reportes">Reportes</a><a href="#faq">Preguntas</a>
+  </nav>
+  <div class="navcta"><a class="btn btn-outline" href="#contacto">Solicitar propuesta</a><a class="btn btn-primary" href="#calculadora">Calcular ahorro ↗</a></div>
+  <button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow"><span class="dot"></span> Seguridad inteligente para edificios</div>
+   <h1>Más seguridad.<br><span>Hasta 40% menos</span><br>en costos.</h1>
+   <p>Vigilancia Segura 24/7 para edificios y condominios. Optimiza tu presupuesto, supervisa cada evento y presenta resultados claros ante tu Junta de Propietarios.</p>
+   <div class="hero-actions"><a class="btn btn-primary" href="#calculadora">Calcular ahorro ahora ↗</a><button class="btn btn-outline" onclick="window.print()">▤ Descargar presentación para Junta</button></div>
+   <div class="hero-note"><span>✓ Monitoreo 24/7</span><span>✓ Reportes auditables</span><span>✓ Protocolos de respuesta</span></div>
+  </div>
+  <div class="visual" aria-label="Ilustración conceptual de edificio y cámara inteligente">
+   <div class="building"><div class="scan"></div></div><div class="cam"><div class="lens"></div></div>
+   <div class="floating float-top">● <span class="status">SISTEMA ACTIVO</span><strong>Central 24/7</strong></div>
+   <div class="floating float-bottom">EVENTO DETECTADO<strong>Acceso supervisado</strong><div class="mini-bars"><i style="--h:12px"></i><i style="--h:18px"></i><i style="--h:23px"></i><i style="--h:16px"></i><i style="--h:26px"></i><i style="--h:20px"></i><i style="--h:14px"></i></div></div>
+  </div>
+ </div>
+</section>
+<div class="trust-strip"><div class="container trust-row">
+ <div class="trust-item"><span class="trust-icon">◉</span> Análisis inteligente de video</div><div class="trust-item"><span class="trust-icon">◷</span> Supervisión continua</div><div class="trust-item"><span class="trust-icon">▤</span> Evidencia y trazabilidad</div><div class="trust-item"><span class="trust-icon">⌂</span> Enfoque residencial</div>
+</div></div>
+<section id="beneficios">
+ <div class="container">
+  <div class="section-head"><div class="kicker">El cambio que tu edificio necesita</div><h2>Menos desgaste operativo.<br>Más control y transparencia.</h2><p>Una alternativa moderna para administrar la seguridad con información clara y procesos medibles.</p></div>
+  <div class="compare">
+   <div class="panel"><div class="panel-title"><span class="icon">↘</span> Vigilancia tradicional</div>
+    <div class="point"><span class="cross">×</span><div><b>Presión sobre el presupuesto</b>Costos recurrentes de personal y cobertura por turnos.</div></div>
+    <div class="point"><span class="cross">×</span><div><b>Continuidad difícil de supervisar</b>Rotación, ausencias y variación en los procedimientos.</div></div>
+    <div class="point"><span class="cross">×</span><div><b>Poca trazabilidad</b>Puede ser complejo reconstruir eventos y documentar incidencias.</div></div>
+    <div class="point"><span class="cross">×</span><div><b>Justificación ante vecinos</b>Necesidad de explicar gastos sin reportes estandarizados.</div></div>
+   </div>
+   <div class="panel dark"><div class="panel-title"><span class="icon">✦</span> Vigilancia virtual inteligente</div>
+    <div class="point"><span class="check">✓</span><div><b>Optimización del gasto</b>Modelo flexible con ahorro potencial según el edificio.</div></div>
+    <div class="point"><span class="check">✓</span><div><b>Monitoreo continuo</b>Eventos revisados bajo protocolos definidos.</div></div>
+    <div class="point"><span class="check">✓</span><div><b>Registro auditable</b>Bitácoras, evidencia y seguimiento de incidencias.</div></div>
+    <div class="point"><span class="check">✓</span><div><b>Decisiones con datos</b>Información útil para administración y Junta.</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="calculator" id="calculadora">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Calculadora de ahorro / ROI</div><h2>Descubre cuánto podría ahorrar tu edificio</h2><p>Ingresa tus costos actuales y obtén una estimación inicial para conversar con tu Junta.</p></div>
+  <div class="calc-grid">
+   <div class="calc-form">
+    <h3>Datos de tu edificio</h3><p class="sub">Ajusta los valores para actualizar el cálculo en tiempo real.</p>
+    <div class="field"><label for="cost">Gasto mensual actual en vigilancia <strong id="costLabel">S/ 12,000</strong></label><input id="cost" type="range" min="1000" max="60000" step="500" value="12000"><div class="input-help">Incluye el costo mensual total que paga actualmente el edificio.</div></div>
+    <div class="field"><label for="points">Accesos / puntos de vigilancia <strong id="pointsLabel">4</strong></label><input id="points" type="range" min="1" max="20" step="1" value="4"></div>
+    <div class="field"><label for="buildingType">Tipo de inmueble</label><select id="buildingType"><option value="Residencial">Edificio residencial</option><option value="Condominio">Condominio</option><option value="Oficinas">Edificio de oficinas</option><option value="Mixto">Uso mixto</option></select></div>
+    <div class="field"><label for="rate">Ahorro estimado <strong id="rateLabel">30%</strong></label><input id="rate" type="range" min="10" max="40" step="1" value="30"><div class="input-help">Rango referencial editable de 10% a 40%. El ahorro real depende de la evaluación técnica y la propuesta.</div></div>
+    <button class="btn btn-blue" style="width:100%" onclick="downloadEstimate()">Generar resumen de cotización ↓</button>
+   </div>
+   <div class="calc-result">
+    <div class="result-top"><div><h3>Tu ahorro estimado</h3><div class="result-caption">Proyección referencial</div></div><span class="save-badge" id="badge">30% de ahorro</span></div>
+    <div class="big-number" id="monthlySave">S/ 3,600 <small>/ mes</small></div><div class="result-caption">Ahorro potencial mensual</div>
+    <div class="metrics"><div class="metric"><span>AHORRO ANUAL</span><strong id="annualSave">S/ 43,200</strong></div><div class="metric"><span>NUEVO COSTO ESTIMADO</span><strong id="newCost">S/ 8,400</strong></div></div>
+    <div class="bar-chart"><div class="bar current"><label>Actual</label></div><div class="bar new" id="newBar"><label>Con servicio</label></div></div><div class="chart-label">Comparación del gasto mensual estimado</div>
+    <p class="fineprint">Estimación ilustrativa, no constituye una oferta ni garantiza un porcentaje de ahorro. La cotización final requiere validar cámaras, accesos, conectividad, respaldo eléctrico, horarios y protocolos.</p>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="funciona">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Cómo funciona</div><h2>Una operación clara, de principio a fin</h2><p>La tecnología identifica señales; el protocolo define cómo verificar y responder.</p></div>
+  <div class="process-grid">
+   <div class="process-card"><div class="step">01</div><h3>Cámaras inteligentes</h3><p>Se aprovecha o evalúa la infraestructura de cámaras y los puntos críticos del edificio.</p></div>
+   <div class="process-card"><div class="step">02</div><h3>Análisis con IA</h3><p>El sistema analiza eventos configurados, como intrusión, merodeo o accesos no autorizados.</p></div>
+   <div class="process-card"><div class="step">03</div><h3>Verificación y respuesta</h3><p>La central revisa la alerta y aplica el protocolo acordado: aviso, disuasión y escalamiento.</p></div>
+  </div>
+ </div>
+</section>
+<section class="control" id="control">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Centro de control</div><h2>De una alerta a una acción documentada</h2><p>Ejemplo visual de cómo se puede presentar la actividad de seguridad.</p></div>
+  <div class="control-shell">
+   <div class="control-copy"><h3>Inteligencia que ayuda a actuar con criterio.</h3><p>Las alertas se verifican con contexto y se registran para facilitar el seguimiento operativo.</p><ul><li>Detección de eventos configurados</li><li>Verificación humana y protocolo de escalamiento</li><li>Historial de incidencias y seguimiento</li><li>Reportes para administración y Junta</li></ul><a href="#contacto" class="btn btn-primary">Agendar demo en vivo ↗</a></div>
+   <div class="dashboard"><div class="dash-head"><span>VIGILANCIA / PANEL DE EVENTOS</span><span class="live">● DEMO</span></div><div class="dash-body">
+    <div class="tabs"><button class="tab active" data-tab="all">Todos los eventos</button><button class="tab" data-tab="alert">Alertas</button><button class="tab" data-tab="done">Verificados</button></div>
+    <div id="events">
+     <div class="event" data-kind="alert"><span class="event-icon">⚠</span><div class="event-info"><b>Movimiento en acceso secundario</b><small>00:42 · Cámara ACC-02 · Ejemplo</small></div><span class="event-tag">REVISAR</span></div>
+     <div class="event" data-kind="done"><span class="event-icon green">✓</span><div class="event-info"><b>Ingreso autorizado registrado</b><small>00:37 · Cámara LOB-01 · Ejemplo</small></div><span class="event-tag ok">VERIFICADO</span></div>
+     <div class="event" data-kind="done"><span class="event-icon green">✓</span><div class="event-info"><b>Zona común despejada</b><small>00:18 · Cámara ZC-03 · Ejemplo</small></div><span class="event-tag ok">CERRADO</span></div>
+    </div>
+   </div><div class="dash-foot"><span>▣ Registro de actividad</span><span>•</span><span>Vista demostrativa, no datos reales</span></div></div>
+  </div>
+ </div>
+</section>
+<section id="reportes">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Casos y reportes</div><h2>Información lista para rendir cuentas</h2><p>Una muestra conceptual de un informe periódico que puede adaptarse a los indicadores del edificio.</p></div>
+  <div class="report-card">
+   <div><h3>Reporte mensual de seguridad</h3><p>Resumen de alertas, eventos verificados, tiempos de atención y recomendaciones. La estructura se define con el administrador y el alcance del servicio.</p><button class="btn btn-blue" onclick="window.print()">Ver / imprimir ejemplo de reporte ↗</button><p class="fineprint">Los datos que aparecen en la vista previa son ilustrativos.</p></div>
+   <div class="report-preview"><div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:900;color:#42566e"><span>INFORME DE MONITOREO</span><span style="color:#18a879">● EJEMPLO</span></div><div class="report-line short"></div><div class="report-line"></div><div class="report-stats"><div class="report-stat"><b>128</b><small>EVENTOS</small></div><div class="report-stat"><b>96%</b><small>VERIFICADOS</small></div><div class="report-stat"><b>04</b><small>INCIDENCIAS</small></div></div><div class="report-line"></div><div class="report-line short"></div><div class="report-line"></div><div class="report-line short"></div></div>
+  </div>
+ </div>
+</section>
+<section id="faq">
+ <div class="container faq-grid">
+  <div class="faq-intro"><div class="kicker">Confianza y respaldo</div><h2>Resolvemos las dudas antes de decidir.</h2><p>La implementación debe partir de una evaluación técnica y de acuerdos claros con la Junta.</p><a class="btn btn-light" href="#contacto">Hablar con un especialista ↗</a></div>
+  <div>
+   <div class="faq-item open"><button class="faq-q">¿La vigilancia virtual reemplaza por completo al personal? <span>−</span></button><div class="faq-a">Depende del inmueble, sus riesgos y las normas aplicables. Puede complementar o reemplazar parte de la cobertura presencial, pero la recomendación debe surgir de una evaluación técnica y de los acuerdos de la Junta.</div></div>
+   <div class="faq-item"><button class="faq-q">¿Qué sucede si se corta internet o la electricidad? <span>+</span></button><div class="faq-a">El diseño debe contemplar conectividad, respaldo eléctrico, almacenamiento local cuando corresponda y procedimientos de contingencia. La disponibilidad depende de la infraestructura y del alcance contratado.</div></div>
+   <div class="faq-item"><button class="faq-q">¿Cómo se atienden las alertas? <span>+</span></button><div class="faq-a">Se define una matriz de eventos, responsables, tiempos objetivo y escalamiento. La central verifica la alerta y registra las acciones realizadas según el protocolo acordado.</div></div>
+   <div class="faq-item"><button class="faq-q">¿Los reportes sirven para la Junta de Propietarios? <span>+</span></button><div class="faq-a">Pueden prepararse resúmenes de eventos, incidencias y acciones para facilitar la rendición de cuentas. El formato y la frecuencia se acuerdan durante la propuesta.</div></div>
+   <div class="faq-item"><button class="faq-q">¿Cómo se protegen las grabaciones y los datos? <span>+</span></button><div class="faq-a">La propuesta debe especificar accesos, retención, tratamiento de datos, medidas de seguridad y responsabilidades, de acuerdo con la normativa aplicable y las políticas del edificio.</div></div>
+  </div>
+ </div>
+</section>
+<section class="final-cta" id="contacto">
+ <div class="container cta-grid">
+  <div><div class="eyebrow"><span class="dot"></span> Da el siguiente paso</div><h2>Presenta una propuesta de seguridad con datos, no con suposiciones.</h2><p>Solicita una evaluación técnica para conocer el alcance, las necesidades de tu edificio y una propuesta formal para la Junta de Propietarios.</p><div class="hero-note"><span>✓ Evaluación de accesos</span><span>✓ Revisión de cámaras</span><span>✓ Propuesta de implementación</span></div></div>
+  <form class="contact-form" id="leadForm"><h3>Solicitar evaluación técnica</h3><p class="sub">Completa tus datos para preparar una solicitud.</p>
+   <div class="field"><label for="name">Nombre y apellido</label><input id="name" required placeholder="Tu nombre"></div>
+   <div class="field"><label for="role">Rol</label><select id="role" required><option value="">Selecciona tu rol</option><option>Administrador</option><option>Presidente de Junta</option><option>Miembro de Junta</option><option>Propietario</option><option>Otro</option></select></div>
+   <div class="field"><label for="building">Nombre del edificio / condominio</label><input id="building" required placeholder="Nombre del inmueble"></div>
+   <div class="field"><label for="phone">Teléfono o correo</label><input id="phone" required placeholder="Teléfono o email"></div>
+   <button class="btn btn-blue" type="submit" style="width:100%">Preparar solicitud ↗</button><div class="form-note">Prototipo: el formulario aún no envía datos a un servidor. Requiere conectar un correo, CRM o backend.</div>
+  </form>
+ </div>
+</section>
+</main>
+<footer><div class="container"><div class="footer-row"><a class="brand footer-brand" href="#inicio"><span class="brandmark">⌁</span><span>VIGILANCIA VIRTUAL<small>INTELIGENTE 24/7</small></span></a><div class="footer-links"><a href="#beneficios">Beneficios</a><a href="#calculadora">Calculadora</a><a href="#faq">FAQ</a><a href="#contacto">Contacto</a><a href="#contacto">Privacidad</a></div></div><div class="copyright">© 2026 Vigilancia Virtual Inteligente 24/7 · Prototipo web conceptual. Las cifras y eventos son ilustrativos.</div></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
